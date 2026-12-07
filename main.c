@@ -35,6 +35,6 @@ int main(void)
 
     printf("min=%d max=%d avg=%.2f\n", min, max, (double)sum / n);
 
-    free(arr);
+    free(arr);     
     return 0;
 }
